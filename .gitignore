@@ -1,8 +1,8 @@
 __pycache__/
 *.py[cod]
 .ipynb_checkpoints/
-venv/
 .venv/
+venv/
 env/
 .DS_Store
 Thumbs.db
@@ -10,3 +10,4 @@ Thumbs.db
 *.tmp
 data/inference/*predictions.csv
 data/inference/test_*.csv
+data/inference/benchmark_predictions.csv
